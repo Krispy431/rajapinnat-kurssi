@@ -1,0 +1,42 @@
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node start viikko6/book.js`[39m
+Testing getAllBooks():
+[
+  {
+    id_book: 1,
+    name: 'The Great Gatsby',
+    author: 'F. Scott Fitzgerald',
+    isbn: '978-0-7432-7356-5'
+  },
+  {
+    id_book: 2,
+    name: 'To Kill a Mockingbird',
+    author: 'Harper Lee',
+    isbn: '978-0-06-112008-4'
+  },
+  {
+    id_book: 3,
+    name: '1984',
+    author: 'George Orwell',
+    isbn: '978-0-452-28423-4'
+  }
+]
+Testing getOneBook():
+{
+  id_book: 1,
+  name: 'The Great Gatsby',
+  author: 'F. Scott Fitzgerald',
+  isbn: '978-0-7432-7356-5'
+}
+Testing addBook():
+Book added with the following information:
+{
+  id_book: 4,
+  name: 'Reapers Gale',
+  author: 'Steven Erikson',
+  isbn: '9780553813166'
+}
+[32m[nodemon] clean exit - waiting for changes before restart[39m
