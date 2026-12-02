@@ -1,0 +1,44 @@
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node start associative_array.js`[39m
+The type of bookArray is:
+object
+Printing all the books:
+[
+  {
+    id_book: 1,
+    name: 'The Great Gatsby',
+    author: 'F. Scott Fitzgerald',
+    isbn: '978-0-7432-7356-5'
+  },
+  {
+    id_book: 2,
+    name: 'To Kill a Mockingbird',
+    author: 'Harper Lee',
+    isbn: '978-0-06-112008-4'
+  },
+  {
+    id_book: 3,
+    name: '1984',
+    author: 'George Orwell',
+    isbn: '978-0-452-28423-4'
+  }
+]
+Printing the first book in the array:
+{
+  id_book: 1,
+  name: 'The Great Gatsby',
+  author: 'F. Scott Fitzgerald',
+  isbn: '978-0-7432-7356-5'
+}
+Printing the name of the first book:
+The Great Gatsby
+Printing the number of rows in the array:
+3
+Printing the names of all books:
+The Great Gatsby
+To Kill a Mockingbird
+1984
+[32m[nodemon] clean exit - waiting for changes before restart[39m

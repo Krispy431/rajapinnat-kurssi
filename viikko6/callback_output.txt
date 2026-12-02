@@ -1,0 +1,10 @@
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node start callback_example.js`[39m
+The application is started
+Demonstrating the callbacks
+This is a demonstration of an anonymous function
+This is a demonstration of an arrow function
+[32m[nodemon] clean exit - waiting for changes before restart[39m
